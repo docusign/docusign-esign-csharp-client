@@ -61,10 +61,12 @@ namespace DocuSign.eSign.Model
         /// <param name="CanManageStampsMetadata">CanManageStampsMetadata.</param>
         /// <param name="CanManageUsers">CanManageUsers.</param>
         /// <param name="CanManageUsersMetadata">Metadata that indicates whether the &#x60;canManageUsers&#x60; property is editable. .</param>
-        /// <param name="CanViewOnlyAccountAdminPages">CanViewOnlyAccountAdminPages.</param>
-        /// <param name="CanViewOnlyAccountAdminPagesMetadata">CanViewOnlyAccountAdminPagesMetadata.</param>
+        /// <param name="CanResetPasswords">CanResetPasswords.</param>
+        /// <param name="CanResetPasswordsMetadata">CanResetPasswordsMetadata.</param>
+        /// <param name="CanViewAllAdminData">CanViewAllAdminData.</param>
+        /// <param name="CanViewAllAdminDataMetadata">CanViewAllAdminDataMetadata.</param>
         /// <param name="CanViewUsers">CanViewUsers.</param>
-        public UserAccountManagementGranularInformation(string CanManageAccountSecuritySettings = default(string), SettingsMetadata CanManageAccountSecuritySettingsMetadata = default(SettingsMetadata), string CanManageAccountSettings = default(string), SettingsMetadata CanManageAccountSettingsMetadata = default(SettingsMetadata), string CanManageAdmins = default(string), SettingsMetadata CanManageAdminsMetadata = default(SettingsMetadata), string CanManageConnect = default(string), SettingsMetadata CanManageConnectMetadata = default(SettingsMetadata), string CanManageDocumentRetention = default(string), SettingsMetadata CanManageDocumentRetentionMetadata = default(SettingsMetadata), string CanManageEnvelopeTransfer = default(string), SettingsMetadata CanManageEnvelopeTransferMetadata = default(SettingsMetadata), string CanManageGroupsButNotUsers = default(string), SettingsMetadata CanManageGroupsButNotUsersMetadata = default(SettingsMetadata), string CanManageJointAgreements = default(string), SettingsMetadata CanManageJointAgreementsMetadata = default(SettingsMetadata), string CanManageReporting = default(string), SettingsMetadata CanManageReportingMetadata = default(SettingsMetadata), string CanManageSharing = default(string), SettingsMetadata CanManageSharingMetadata = default(SettingsMetadata), string CanManageSigningGroups = default(string), SettingsMetadata CanManageSigningGroupsMetadata = default(SettingsMetadata), string CanManageStamps = default(string), SettingsMetadata CanManageStampsMetadata = default(SettingsMetadata), string CanManageUsers = default(string), SettingsMetadata CanManageUsersMetadata = default(SettingsMetadata), string CanViewOnlyAccountAdminPages = default(string), SettingsMetadata CanViewOnlyAccountAdminPagesMetadata = default(SettingsMetadata), string CanViewUsers = default(string))
+        public UserAccountManagementGranularInformation(string CanManageAccountSecuritySettings = default(string), SettingsMetadata CanManageAccountSecuritySettingsMetadata = default(SettingsMetadata), string CanManageAccountSettings = default(string), SettingsMetadata CanManageAccountSettingsMetadata = default(SettingsMetadata), string CanManageAdmins = default(string), SettingsMetadata CanManageAdminsMetadata = default(SettingsMetadata), string CanManageConnect = default(string), SettingsMetadata CanManageConnectMetadata = default(SettingsMetadata), string CanManageDocumentRetention = default(string), SettingsMetadata CanManageDocumentRetentionMetadata = default(SettingsMetadata), string CanManageEnvelopeTransfer = default(string), SettingsMetadata CanManageEnvelopeTransferMetadata = default(SettingsMetadata), string CanManageGroupsButNotUsers = default(string), SettingsMetadata CanManageGroupsButNotUsersMetadata = default(SettingsMetadata), string CanManageJointAgreements = default(string), SettingsMetadata CanManageJointAgreementsMetadata = default(SettingsMetadata), string CanManageReporting = default(string), SettingsMetadata CanManageReportingMetadata = default(SettingsMetadata), string CanManageSharing = default(string), SettingsMetadata CanManageSharingMetadata = default(SettingsMetadata), string CanManageSigningGroups = default(string), SettingsMetadata CanManageSigningGroupsMetadata = default(SettingsMetadata), string CanManageStamps = default(string), SettingsMetadata CanManageStampsMetadata = default(SettingsMetadata), string CanManageUsers = default(string), SettingsMetadata CanManageUsersMetadata = default(SettingsMetadata), string CanResetPasswords = default(string), SettingsMetadata CanResetPasswordsMetadata = default(SettingsMetadata), string CanViewAllAdminData = default(string), SettingsMetadata CanViewAllAdminDataMetadata = default(SettingsMetadata), string CanViewUsers = default(string))
         {
             this.CanManageAccountSecuritySettings = CanManageAccountSecuritySettings;
             this.CanManageAccountSecuritySettingsMetadata = CanManageAccountSecuritySettingsMetadata;
@@ -92,8 +94,10 @@ namespace DocuSign.eSign.Model
             this.CanManageStampsMetadata = CanManageStampsMetadata;
             this.CanManageUsers = CanManageUsers;
             this.CanManageUsersMetadata = CanManageUsersMetadata;
-            this.CanViewOnlyAccountAdminPages = CanViewOnlyAccountAdminPages;
-            this.CanViewOnlyAccountAdminPagesMetadata = CanViewOnlyAccountAdminPagesMetadata;
+            this.CanResetPasswords = CanResetPasswords;
+            this.CanResetPasswordsMetadata = CanResetPasswordsMetadata;
+            this.CanViewAllAdminData = CanViewAllAdminData;
+            this.CanViewAllAdminDataMetadata = CanViewAllAdminDataMetadata;
             this.CanViewUsers = CanViewUsers;
         }
         
@@ -231,15 +235,25 @@ namespace DocuSign.eSign.Model
         [DataMember(Name="canManageUsersMetadata", EmitDefaultValue=false)]
         public SettingsMetadata CanManageUsersMetadata { get; set; }
         /// <summary>
-        /// Gets or Sets CanViewOnlyAccountAdminPages
+        /// Gets or Sets CanResetPasswords
         /// </summary>
-        [DataMember(Name="canViewOnlyAccountAdminPages", EmitDefaultValue=false)]
-        public string CanViewOnlyAccountAdminPages { get; set; }
+        [DataMember(Name="canResetPasswords", EmitDefaultValue=false)]
+        public string CanResetPasswords { get; set; }
         /// <summary>
-        /// Gets or Sets CanViewOnlyAccountAdminPagesMetadata
+        /// Gets or Sets CanResetPasswordsMetadata
         /// </summary>
-        [DataMember(Name="canViewOnlyAccountAdminPagesMetadata", EmitDefaultValue=false)]
-        public SettingsMetadata CanViewOnlyAccountAdminPagesMetadata { get; set; }
+        [DataMember(Name="canResetPasswordsMetadata", EmitDefaultValue=false)]
+        public SettingsMetadata CanResetPasswordsMetadata { get; set; }
+        /// <summary>
+        /// Gets or Sets CanViewAllAdminData
+        /// </summary>
+        [DataMember(Name="canViewAllAdminData", EmitDefaultValue=false)]
+        public string CanViewAllAdminData { get; set; }
+        /// <summary>
+        /// Gets or Sets CanViewAllAdminDataMetadata
+        /// </summary>
+        [DataMember(Name="canViewAllAdminDataMetadata", EmitDefaultValue=false)]
+        public SettingsMetadata CanViewAllAdminDataMetadata { get; set; }
         /// <summary>
         /// Gets or Sets CanViewUsers
         /// </summary>
@@ -279,8 +293,10 @@ namespace DocuSign.eSign.Model
             sb.Append("  CanManageStampsMetadata: ").Append(CanManageStampsMetadata).Append("\n");
             sb.Append("  CanManageUsers: ").Append(CanManageUsers).Append("\n");
             sb.Append("  CanManageUsersMetadata: ").Append(CanManageUsersMetadata).Append("\n");
-            sb.Append("  CanViewOnlyAccountAdminPages: ").Append(CanViewOnlyAccountAdminPages).Append("\n");
-            sb.Append("  CanViewOnlyAccountAdminPagesMetadata: ").Append(CanViewOnlyAccountAdminPagesMetadata).Append("\n");
+            sb.Append("  CanResetPasswords: ").Append(CanResetPasswords).Append("\n");
+            sb.Append("  CanResetPasswordsMetadata: ").Append(CanResetPasswordsMetadata).Append("\n");
+            sb.Append("  CanViewAllAdminData: ").Append(CanViewAllAdminData).Append("\n");
+            sb.Append("  CanViewAllAdminDataMetadata: ").Append(CanViewAllAdminDataMetadata).Append("\n");
             sb.Append("  CanViewUsers: ").Append(CanViewUsers).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -449,14 +465,24 @@ namespace DocuSign.eSign.Model
                     this.CanManageUsersMetadata.Equals(other.CanManageUsersMetadata)
                 ) && 
                 (
-                    this.CanViewOnlyAccountAdminPages == other.CanViewOnlyAccountAdminPages ||
-                    this.CanViewOnlyAccountAdminPages != null &&
-                    this.CanViewOnlyAccountAdminPages.Equals(other.CanViewOnlyAccountAdminPages)
+                    this.CanResetPasswords == other.CanResetPasswords ||
+                    this.CanResetPasswords != null &&
+                    this.CanResetPasswords.Equals(other.CanResetPasswords)
                 ) && 
                 (
-                    this.CanViewOnlyAccountAdminPagesMetadata == other.CanViewOnlyAccountAdminPagesMetadata ||
-                    this.CanViewOnlyAccountAdminPagesMetadata != null &&
-                    this.CanViewOnlyAccountAdminPagesMetadata.Equals(other.CanViewOnlyAccountAdminPagesMetadata)
+                    this.CanResetPasswordsMetadata == other.CanResetPasswordsMetadata ||
+                    this.CanResetPasswordsMetadata != null &&
+                    this.CanResetPasswordsMetadata.Equals(other.CanResetPasswordsMetadata)
+                ) && 
+                (
+                    this.CanViewAllAdminData == other.CanViewAllAdminData ||
+                    this.CanViewAllAdminData != null &&
+                    this.CanViewAllAdminData.Equals(other.CanViewAllAdminData)
+                ) && 
+                (
+                    this.CanViewAllAdminDataMetadata == other.CanViewAllAdminDataMetadata ||
+                    this.CanViewAllAdminDataMetadata != null &&
+                    this.CanViewAllAdminDataMetadata.Equals(other.CanViewAllAdminDataMetadata)
                 ) && 
                 (
                     this.CanViewUsers == other.CanViewUsers ||
@@ -528,10 +554,14 @@ namespace DocuSign.eSign.Model
                     hash = hash * 59 + this.CanManageUsers.GetHashCode();
                 if (this.CanManageUsersMetadata != null)
                     hash = hash * 59 + this.CanManageUsersMetadata.GetHashCode();
-                if (this.CanViewOnlyAccountAdminPages != null)
-                    hash = hash * 59 + this.CanViewOnlyAccountAdminPages.GetHashCode();
-                if (this.CanViewOnlyAccountAdminPagesMetadata != null)
-                    hash = hash * 59 + this.CanViewOnlyAccountAdminPagesMetadata.GetHashCode();
+                if (this.CanResetPasswords != null)
+                    hash = hash * 59 + this.CanResetPasswords.GetHashCode();
+                if (this.CanResetPasswordsMetadata != null)
+                    hash = hash * 59 + this.CanResetPasswordsMetadata.GetHashCode();
+                if (this.CanViewAllAdminData != null)
+                    hash = hash * 59 + this.CanViewAllAdminData.GetHashCode();
+                if (this.CanViewAllAdminDataMetadata != null)
+                    hash = hash * 59 + this.CanViewAllAdminDataMetadata.GetHashCode();
                 if (this.CanViewUsers != null)
                     hash = hash * 59 + this.CanViewUsers.GetHashCode();
                 return hash;

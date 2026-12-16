@@ -37,16 +37,18 @@ namespace DocuSign.eSign.Model
         /// </summary>
         /// <param name="AmountReference">AmountReference.</param>
         /// <param name="Description">Description.</param>
+        /// <param name="Mode">Mode.</param>
         /// <param name="Name">Name.</param>
         /// <param name="PriceId">PriceId.</param>
         /// <param name="ProductId">ProductId.</param>
         /// <param name="Quantity">Quantity.</param>
         /// <param name="Type">Type.</param>
         /// <param name="UnitAmount">UnitAmount.</param>
-        public ExtendPaymentLineItem(string AmountReference = default(string), string Description = default(string), string Name = default(string), string PriceId = default(string), string ProductId = default(string), string Quantity = default(string), string Type = default(string), string UnitAmount = default(string))
+        public ExtendPaymentLineItem(string AmountReference = default(string), string Description = default(string), string Mode = default(string), string Name = default(string), string PriceId = default(string), string ProductId = default(string), string Quantity = default(string), string Type = default(string), string UnitAmount = default(string))
         {
             this.AmountReference = AmountReference;
             this.Description = Description;
+            this.Mode = Mode;
             this.Name = Name;
             this.PriceId = PriceId;
             this.ProductId = ProductId;
@@ -65,6 +67,11 @@ namespace DocuSign.eSign.Model
         /// </summary>
         [DataMember(Name="description", EmitDefaultValue=false)]
         public string Description { get; set; }
+        /// <summary>
+        /// Gets or Sets Mode
+        /// </summary>
+        [DataMember(Name="mode", EmitDefaultValue=false)]
+        public string Mode { get; set; }
         /// <summary>
         /// Gets or Sets Name
         /// </summary>
@@ -105,6 +112,7 @@ namespace DocuSign.eSign.Model
             sb.Append("class ExtendPaymentLineItem {\n");
             sb.Append("  AmountReference: ").Append(AmountReference).Append("\n");
             sb.Append("  Description: ").Append(Description).Append("\n");
+            sb.Append("  Mode: ").Append(Mode).Append("\n");
             sb.Append("  Name: ").Append(Name).Append("\n");
             sb.Append("  PriceId: ").Append(PriceId).Append("\n");
             sb.Append("  ProductId: ").Append(ProductId).Append("\n");
@@ -158,6 +166,11 @@ namespace DocuSign.eSign.Model
                     this.Description.Equals(other.Description)
                 ) && 
                 (
+                    this.Mode == other.Mode ||
+                    this.Mode != null &&
+                    this.Mode.Equals(other.Mode)
+                ) && 
+                (
                     this.Name == other.Name ||
                     this.Name != null &&
                     this.Name.Equals(other.Name)
@@ -204,6 +217,8 @@ namespace DocuSign.eSign.Model
                     hash = hash * 59 + this.AmountReference.GetHashCode();
                 if (this.Description != null)
                     hash = hash * 59 + this.Description.GetHashCode();
+                if (this.Mode != null)
+                    hash = hash * 59 + this.Mode.GetHashCode();
                 if (this.Name != null)
                     hash = hash * 59 + this.Name.GetHashCode();
                 if (this.PriceId != null)

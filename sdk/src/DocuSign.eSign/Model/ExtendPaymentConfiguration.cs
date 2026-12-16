@@ -36,6 +36,7 @@ namespace DocuSign.eSign.Model
         /// Initializes a new instance of the <see cref="ExtendPaymentConfiguration" /> class.
         /// </summary>
         /// <param name="AppId">AppId.</param>
+        /// <param name="BillingMethod">BillingMethod.</param>
         /// <param name="ConnectionInstanceId">ConnectionInstanceId.</param>
         /// <param name="Currency">Currency.</param>
         /// <param name="DurationEnd">DurationEnd.</param>
@@ -45,9 +46,11 @@ namespace DocuSign.eSign.Model
         /// <param name="PaymentMethods">PaymentMethods.</param>
         /// <param name="PaymentMode">PaymentMode.</param>
         /// <param name="TabRole">TabRole.</param>
-        public ExtendPaymentConfiguration(string AppId = default(string), string ConnectionInstanceId = default(string), string Currency = default(string), string DurationEnd = default(string), string DurationStart = default(string), List<ExtendPaymentLineItem> LineItems = default(List<ExtendPaymentLineItem>), string PaymentDueDays = default(string), List<string> PaymentMethods = default(List<string>), string PaymentMode = default(string), string TabRole = default(string))
+        /// <param name="Version">Version.</param>
+        public ExtendPaymentConfiguration(string AppId = default(string), string BillingMethod = default(string), string ConnectionInstanceId = default(string), string Currency = default(string), string DurationEnd = default(string), string DurationStart = default(string), List<ExtendPaymentLineItem> LineItems = default(List<ExtendPaymentLineItem>), string PaymentDueDays = default(string), List<string> PaymentMethods = default(List<string>), string PaymentMode = default(string), string TabRole = default(string), string Version = default(string))
         {
             this.AppId = AppId;
+            this.BillingMethod = BillingMethod;
             this.ConnectionInstanceId = ConnectionInstanceId;
             this.Currency = Currency;
             this.DurationEnd = DurationEnd;
@@ -57,6 +60,7 @@ namespace DocuSign.eSign.Model
             this.PaymentMethods = PaymentMethods;
             this.PaymentMode = PaymentMode;
             this.TabRole = TabRole;
+            this.Version = Version;
         }
         
         /// <summary>
@@ -64,6 +68,11 @@ namespace DocuSign.eSign.Model
         /// </summary>
         [DataMember(Name="appId", EmitDefaultValue=false)]
         public string AppId { get; set; }
+        /// <summary>
+        /// Gets or Sets BillingMethod
+        /// </summary>
+        [DataMember(Name="billingMethod", EmitDefaultValue=false)]
+        public string BillingMethod { get; set; }
         /// <summary>
         /// Gets or Sets ConnectionInstanceId
         /// </summary>
@@ -110,6 +119,11 @@ namespace DocuSign.eSign.Model
         [DataMember(Name="tabRole", EmitDefaultValue=false)]
         public string TabRole { get; set; }
         /// <summary>
+        /// Gets or Sets Version
+        /// </summary>
+        [DataMember(Name="version", EmitDefaultValue=false)]
+        public string Version { get; set; }
+        /// <summary>
         /// Returns the string presentation of the object
         /// </summary>
         /// <returns>String presentation of the object</returns>
@@ -118,6 +132,7 @@ namespace DocuSign.eSign.Model
             var sb = new StringBuilder();
             sb.Append("class ExtendPaymentConfiguration {\n");
             sb.Append("  AppId: ").Append(AppId).Append("\n");
+            sb.Append("  BillingMethod: ").Append(BillingMethod).Append("\n");
             sb.Append("  ConnectionInstanceId: ").Append(ConnectionInstanceId).Append("\n");
             sb.Append("  Currency: ").Append(Currency).Append("\n");
             sb.Append("  DurationEnd: ").Append(DurationEnd).Append("\n");
@@ -127,6 +142,7 @@ namespace DocuSign.eSign.Model
             sb.Append("  PaymentMethods: ").Append(PaymentMethods).Append("\n");
             sb.Append("  PaymentMode: ").Append(PaymentMode).Append("\n");
             sb.Append("  TabRole: ").Append(TabRole).Append("\n");
+            sb.Append("  Version: ").Append(Version).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -167,6 +183,11 @@ namespace DocuSign.eSign.Model
                     this.AppId == other.AppId ||
                     this.AppId != null &&
                     this.AppId.Equals(other.AppId)
+                ) && 
+                (
+                    this.BillingMethod == other.BillingMethod ||
+                    this.BillingMethod != null &&
+                    this.BillingMethod.Equals(other.BillingMethod)
                 ) && 
                 (
                     this.ConnectionInstanceId == other.ConnectionInstanceId ||
@@ -212,6 +233,11 @@ namespace DocuSign.eSign.Model
                     this.TabRole == other.TabRole ||
                     this.TabRole != null &&
                     this.TabRole.Equals(other.TabRole)
+                ) && 
+                (
+                    this.Version == other.Version ||
+                    this.Version != null &&
+                    this.Version.Equals(other.Version)
                 );
         }
 
@@ -228,6 +254,8 @@ namespace DocuSign.eSign.Model
                 // Suitable nullity checks etc, of course :)
                 if (this.AppId != null)
                     hash = hash * 59 + this.AppId.GetHashCode();
+                if (this.BillingMethod != null)
+                    hash = hash * 59 + this.BillingMethod.GetHashCode();
                 if (this.ConnectionInstanceId != null)
                     hash = hash * 59 + this.ConnectionInstanceId.GetHashCode();
                 if (this.Currency != null)
@@ -246,6 +274,8 @@ namespace DocuSign.eSign.Model
                     hash = hash * 59 + this.PaymentMode.GetHashCode();
                 if (this.TabRole != null)
                     hash = hash * 59 + this.TabRole.GetHashCode();
+                if (this.Version != null)
+                    hash = hash * 59 + this.Version.GetHashCode();
                 return hash;
             }
         }

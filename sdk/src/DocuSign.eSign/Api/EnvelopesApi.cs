@@ -19848,6 +19848,8 @@ namespace DocuSign.eSign.Api
             public string maxHeight {get; set;}
             /// Sets the maximum width for the page image in pixels. The dpi is recalculated based on this setting. 
             public string maxWidth {get; set;}
+            /// When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the &#x60;Content-Type&#x60; response header (single page) or the &#x60;mimeType&#x60; property (multiple pages). 
+            public string preferSvg {get; set;}
             /// 
             public string showChanges {get; set;}
         }
@@ -19927,6 +19929,7 @@ namespace DocuSign.eSign.Api
                 if (options.dpi != null) localVarQueryParams.Add("dpi", this.ApiClient.ParameterToString(options.dpi)); // query parameter
                 if (options.maxHeight != null) localVarQueryParams.Add("max_height", this.ApiClient.ParameterToString(options.maxHeight)); // query parameter
                 if (options.maxWidth != null) localVarQueryParams.Add("max_width", this.ApiClient.ParameterToString(options.maxWidth)); // query parameter
+                if (options.preferSvg != null) localVarQueryParams.Add("prefer_svg", this.ApiClient.ParameterToString(options.preferSvg)); // query parameter
                 if (options.showChanges != null) localVarQueryParams.Add("show_changes", this.ApiClient.ParameterToString(options.showChanges)); // query parameter
             }
 
@@ -20030,6 +20033,7 @@ namespace DocuSign.eSign.Api
                 if (options.dpi != null) localVarQueryParams.Add("dpi", this.ApiClient.ParameterToString(options.dpi)); // query parameter
                 if (options.maxHeight != null) localVarQueryParams.Add("max_height", this.ApiClient.ParameterToString(options.maxHeight)); // query parameter
                 if (options.maxWidth != null) localVarQueryParams.Add("max_width", this.ApiClient.ParameterToString(options.maxWidth)); // query parameter
+                if (options.preferSvg != null) localVarQueryParams.Add("prefer_svg", this.ApiClient.ParameterToString(options.preferSvg)); // query parameter
                 if (options.showChanges != null) localVarQueryParams.Add("show_changes", this.ApiClient.ParameterToString(options.showChanges)); // query parameter
             }
 
@@ -23195,6 +23199,8 @@ namespace DocuSign.eSign.Api
             public string maxWidth {get; set;}
             /// 
             public string nocache {get; set;}
+            /// When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the &#x60;Content-Type&#x60; response header (single page) or the &#x60;mimeType&#x60; property (multiple pages). 
+            public string preferSvg {get; set;}
             /// 
             public string showChanges {get; set;}
             /// 
@@ -23272,6 +23278,7 @@ namespace DocuSign.eSign.Api
                 if (options.maxHeight != null) localVarQueryParams.Add("max_height", this.ApiClient.ParameterToString(options.maxHeight)); // query parameter
                 if (options.maxWidth != null) localVarQueryParams.Add("max_width", this.ApiClient.ParameterToString(options.maxWidth)); // query parameter
                 if (options.nocache != null) localVarQueryParams.Add("nocache", this.ApiClient.ParameterToString(options.nocache)); // query parameter
+                if (options.preferSvg != null) localVarQueryParams.Add("prefer_svg", this.ApiClient.ParameterToString(options.preferSvg)); // query parameter
                 if (options.showChanges != null) localVarQueryParams.Add("show_changes", this.ApiClient.ParameterToString(options.showChanges)); // query parameter
                 if (options.startPosition != null) localVarQueryParams.Add("start_position", this.ApiClient.ParameterToString(options.startPosition)); // query parameter
             }
@@ -23372,6 +23379,7 @@ namespace DocuSign.eSign.Api
                 if (options.maxHeight != null) localVarQueryParams.Add("max_height", this.ApiClient.ParameterToString(options.maxHeight)); // query parameter
                 if (options.maxWidth != null) localVarQueryParams.Add("max_width", this.ApiClient.ParameterToString(options.maxWidth)); // query parameter
                 if (options.nocache != null) localVarQueryParams.Add("nocache", this.ApiClient.ParameterToString(options.nocache)); // query parameter
+                if (options.preferSvg != null) localVarQueryParams.Add("prefer_svg", this.ApiClient.ParameterToString(options.preferSvg)); // query parameter
                 if (options.showChanges != null) localVarQueryParams.Add("show_changes", this.ApiClient.ParameterToString(options.showChanges)); // query parameter
                 if (options.startPosition != null) localVarQueryParams.Add("start_position", this.ApiClient.ParameterToString(options.startPosition)); // query parameter
             }

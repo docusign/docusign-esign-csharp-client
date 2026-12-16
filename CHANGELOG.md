@@ -1,5 +1,10 @@
 ﻿# DocuSign C# Client Changelog
 
+## [v12.0.0] - eSignature API v2.1-26.4.00.01 - 2026-11-19
+### Changed
+- Added support for version v2.1-26.4.00.01 of the DocuSign ESignature API.
+- Updated the SDK release version.
+
 ## [v11.1.0] - eSignature API v2.1-26.3.01.02 - 2026-09-30
 ### Changed
 - Added support for version v2.1-26.3.01.02 of the DocuSign ESignature API.

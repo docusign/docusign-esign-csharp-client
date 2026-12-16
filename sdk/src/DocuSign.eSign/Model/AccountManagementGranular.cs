@@ -61,9 +61,12 @@ namespace DocuSign.eSign.Model
         /// <param name="AllowManageStampsMetadata">AllowManageStampsMetadata.</param>
         /// <param name="AllowManageUsers">AllowManageUsers.</param>
         /// <param name="AllowManageUsersMetadata">AllowManageUsersMetadata.</param>
+        /// <param name="AllowResetPasswords">AllowResetPasswords.</param>
+        /// <param name="AllowResetPasswordsMetadata">AllowResetPasswordsMetadata.</param>
+        /// <param name="AllowViewAllAdminData">AllowViewAllAdminData.</param>
+        /// <param name="AllowViewAllAdminDataMetadata">AllowViewAllAdminDataMetadata.</param>
         /// <param name="AllowViewUsers">AllowViewUsers.</param>
-        /// <param name="ViewOnlyAccountAdminPages">ViewOnlyAccountAdminPages.</param>
-        public AccountManagementGranular(string AllowManageAccountSecuritySettings = default(string), SettingsMetadata AllowManageAccountSecuritySettingsMetadata = default(SettingsMetadata), string AllowManageAccountSettings = default(string), SettingsMetadata AllowManageAccountSettingsMetadata = default(SettingsMetadata), string AllowManageAdmins = default(string), SettingsMetadata AllowManageAdminsMetadata = default(SettingsMetadata), string AllowManageConnect = default(string), SettingsMetadata AllowManageConnectMetadata = default(SettingsMetadata), string AllowManageDocumentRetention = default(string), SettingsMetadata AllowManageDocumentRetentionMetadata = default(SettingsMetadata), string AllowManageEnvelopeTransfer = default(string), SettingsMetadata AllowManageEnvelopeTransferMetadata = default(SettingsMetadata), string AllowManageGroupsButNotUsers = default(string), SettingsMetadata AllowManageGroupsButNotUsersMetadata = default(SettingsMetadata), string AllowManageJointAgreements = default(string), SettingsMetadata AllowManageJointAgreementsMetadata = default(SettingsMetadata), string AllowManageReporting = default(string), SettingsMetadata AllowManageReportingMetadata = default(SettingsMetadata), string AllowManageSharing = default(string), SettingsMetadata AllowManageSharingMetadata = default(SettingsMetadata), string AllowManageSigningGroups = default(string), SettingsMetadata AllowManageSigningGroupsMetadata = default(SettingsMetadata), string AllowManageStamps = default(string), SettingsMetadata AllowManageStampsMetadata = default(SettingsMetadata), string AllowManageUsers = default(string), SettingsMetadata AllowManageUsersMetadata = default(SettingsMetadata), string AllowViewUsers = default(string), string ViewOnlyAccountAdminPages = default(string))
+        public AccountManagementGranular(string AllowManageAccountSecuritySettings = default(string), SettingsMetadata AllowManageAccountSecuritySettingsMetadata = default(SettingsMetadata), string AllowManageAccountSettings = default(string), SettingsMetadata AllowManageAccountSettingsMetadata = default(SettingsMetadata), string AllowManageAdmins = default(string), SettingsMetadata AllowManageAdminsMetadata = default(SettingsMetadata), string AllowManageConnect = default(string), SettingsMetadata AllowManageConnectMetadata = default(SettingsMetadata), string AllowManageDocumentRetention = default(string), SettingsMetadata AllowManageDocumentRetentionMetadata = default(SettingsMetadata), string AllowManageEnvelopeTransfer = default(string), SettingsMetadata AllowManageEnvelopeTransferMetadata = default(SettingsMetadata), string AllowManageGroupsButNotUsers = default(string), SettingsMetadata AllowManageGroupsButNotUsersMetadata = default(SettingsMetadata), string AllowManageJointAgreements = default(string), SettingsMetadata AllowManageJointAgreementsMetadata = default(SettingsMetadata), string AllowManageReporting = default(string), SettingsMetadata AllowManageReportingMetadata = default(SettingsMetadata), string AllowManageSharing = default(string), SettingsMetadata AllowManageSharingMetadata = default(SettingsMetadata), string AllowManageSigningGroups = default(string), SettingsMetadata AllowManageSigningGroupsMetadata = default(SettingsMetadata), string AllowManageStamps = default(string), SettingsMetadata AllowManageStampsMetadata = default(SettingsMetadata), string AllowManageUsers = default(string), SettingsMetadata AllowManageUsersMetadata = default(SettingsMetadata), string AllowResetPasswords = default(string), SettingsMetadata AllowResetPasswordsMetadata = default(SettingsMetadata), string AllowViewAllAdminData = default(string), SettingsMetadata AllowViewAllAdminDataMetadata = default(SettingsMetadata), string AllowViewUsers = default(string))
         {
             this.AllowManageAccountSecuritySettings = AllowManageAccountSecuritySettings;
             this.AllowManageAccountSecuritySettingsMetadata = AllowManageAccountSecuritySettingsMetadata;
@@ -91,8 +94,11 @@ namespace DocuSign.eSign.Model
             this.AllowManageStampsMetadata = AllowManageStampsMetadata;
             this.AllowManageUsers = AllowManageUsers;
             this.AllowManageUsersMetadata = AllowManageUsersMetadata;
+            this.AllowResetPasswords = AllowResetPasswords;
+            this.AllowResetPasswordsMetadata = AllowResetPasswordsMetadata;
+            this.AllowViewAllAdminData = AllowViewAllAdminData;
+            this.AllowViewAllAdminDataMetadata = AllowViewAllAdminDataMetadata;
             this.AllowViewUsers = AllowViewUsers;
-            this.ViewOnlyAccountAdminPages = ViewOnlyAccountAdminPages;
         }
         
         /// <summary>
@@ -226,15 +232,30 @@ namespace DocuSign.eSign.Model
         [DataMember(Name="allowManageUsersMetadata", EmitDefaultValue=false)]
         public SettingsMetadata AllowManageUsersMetadata { get; set; }
         /// <summary>
+        /// Gets or Sets AllowResetPasswords
+        /// </summary>
+        [DataMember(Name="allowResetPasswords", EmitDefaultValue=false)]
+        public string AllowResetPasswords { get; set; }
+        /// <summary>
+        /// Gets or Sets AllowResetPasswordsMetadata
+        /// </summary>
+        [DataMember(Name="allowResetPasswordsMetadata", EmitDefaultValue=false)]
+        public SettingsMetadata AllowResetPasswordsMetadata { get; set; }
+        /// <summary>
+        /// Gets or Sets AllowViewAllAdminData
+        /// </summary>
+        [DataMember(Name="allowViewAllAdminData", EmitDefaultValue=false)]
+        public string AllowViewAllAdminData { get; set; }
+        /// <summary>
+        /// Gets or Sets AllowViewAllAdminDataMetadata
+        /// </summary>
+        [DataMember(Name="allowViewAllAdminDataMetadata", EmitDefaultValue=false)]
+        public SettingsMetadata AllowViewAllAdminDataMetadata { get; set; }
+        /// <summary>
         /// Gets or Sets AllowViewUsers
         /// </summary>
         [DataMember(Name="allowViewUsers", EmitDefaultValue=false)]
         public string AllowViewUsers { get; set; }
-        /// <summary>
-        /// Gets or Sets ViewOnlyAccountAdminPages
-        /// </summary>
-        [DataMember(Name="viewOnlyAccountAdminPages", EmitDefaultValue=false)]
-        public string ViewOnlyAccountAdminPages { get; set; }
         /// <summary>
         /// Returns the string presentation of the object
         /// </summary>
@@ -269,8 +290,11 @@ namespace DocuSign.eSign.Model
             sb.Append("  AllowManageStampsMetadata: ").Append(AllowManageStampsMetadata).Append("\n");
             sb.Append("  AllowManageUsers: ").Append(AllowManageUsers).Append("\n");
             sb.Append("  AllowManageUsersMetadata: ").Append(AllowManageUsersMetadata).Append("\n");
+            sb.Append("  AllowResetPasswords: ").Append(AllowResetPasswords).Append("\n");
+            sb.Append("  AllowResetPasswordsMetadata: ").Append(AllowResetPasswordsMetadata).Append("\n");
+            sb.Append("  AllowViewAllAdminData: ").Append(AllowViewAllAdminData).Append("\n");
+            sb.Append("  AllowViewAllAdminDataMetadata: ").Append(AllowViewAllAdminDataMetadata).Append("\n");
             sb.Append("  AllowViewUsers: ").Append(AllowViewUsers).Append("\n");
-            sb.Append("  ViewOnlyAccountAdminPages: ").Append(ViewOnlyAccountAdminPages).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -438,14 +462,29 @@ namespace DocuSign.eSign.Model
                     this.AllowManageUsersMetadata.Equals(other.AllowManageUsersMetadata)
                 ) && 
                 (
+                    this.AllowResetPasswords == other.AllowResetPasswords ||
+                    this.AllowResetPasswords != null &&
+                    this.AllowResetPasswords.Equals(other.AllowResetPasswords)
+                ) && 
+                (
+                    this.AllowResetPasswordsMetadata == other.AllowResetPasswordsMetadata ||
+                    this.AllowResetPasswordsMetadata != null &&
+                    this.AllowResetPasswordsMetadata.Equals(other.AllowResetPasswordsMetadata)
+                ) && 
+                (
+                    this.AllowViewAllAdminData == other.AllowViewAllAdminData ||
+                    this.AllowViewAllAdminData != null &&
+                    this.AllowViewAllAdminData.Equals(other.AllowViewAllAdminData)
+                ) && 
+                (
+                    this.AllowViewAllAdminDataMetadata == other.AllowViewAllAdminDataMetadata ||
+                    this.AllowViewAllAdminDataMetadata != null &&
+                    this.AllowViewAllAdminDataMetadata.Equals(other.AllowViewAllAdminDataMetadata)
+                ) && 
+                (
                     this.AllowViewUsers == other.AllowViewUsers ||
                     this.AllowViewUsers != null &&
                     this.AllowViewUsers.Equals(other.AllowViewUsers)
-                ) && 
-                (
-                    this.ViewOnlyAccountAdminPages == other.ViewOnlyAccountAdminPages ||
-                    this.ViewOnlyAccountAdminPages != null &&
-                    this.ViewOnlyAccountAdminPages.Equals(other.ViewOnlyAccountAdminPages)
                 );
         }
 
@@ -512,10 +551,16 @@ namespace DocuSign.eSign.Model
                     hash = hash * 59 + this.AllowManageUsers.GetHashCode();
                 if (this.AllowManageUsersMetadata != null)
                     hash = hash * 59 + this.AllowManageUsersMetadata.GetHashCode();
+                if (this.AllowResetPasswords != null)
+                    hash = hash * 59 + this.AllowResetPasswords.GetHashCode();
+                if (this.AllowResetPasswordsMetadata != null)
+                    hash = hash * 59 + this.AllowResetPasswordsMetadata.GetHashCode();
+                if (this.AllowViewAllAdminData != null)
+                    hash = hash * 59 + this.AllowViewAllAdminData.GetHashCode();
+                if (this.AllowViewAllAdminDataMetadata != null)
+                    hash = hash * 59 + this.AllowViewAllAdminDataMetadata.GetHashCode();
                 if (this.AllowViewUsers != null)
                     hash = hash * 59 + this.AllowViewUsers.GetHashCode();
-                if (this.ViewOnlyAccountAdminPages != null)
-                    hash = hash * 59 + this.ViewOnlyAccountAdminPages.GetHashCode();
                 return hash;
             }
         }

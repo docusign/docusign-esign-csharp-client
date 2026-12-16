@@ -63,6 +63,8 @@ namespace DocuSign.eSign.Model
         /// <param name="HideUseATemplateInPrepare">HideUseATemplateInPrepare.</param>
         /// <param name="HideUseATemplateInPrepareMetadata">HideUseATemplateInPrepareMetadata.</param>
         /// <param name="HideUseATemplateMetadata">HideUseATemplateMetadata.</param>
+        /// <param name="IsNetworkConfigCustodian">IsNetworkConfigCustodian.</param>
+        /// <param name="IsNetworkConfigCustodianMetadata">IsNetworkConfigCustodianMetadata.</param>
         /// <param name="OrderBasedRecipientIdGeneration">OrderBasedRecipientIdGeneration.</param>
         /// <param name="OrderBasedRecipientIdGenerationMetadata">OrderBasedRecipientIdGenerationMetadata.</param>
         /// <param name="RemoveEnvelopeForwarding">RemoveEnvelopeForwarding.</param>
@@ -71,7 +73,7 @@ namespace DocuSign.eSign.Model
         /// <param name="ShouldRedactAccessCodeMetadata">ShouldRedactAccessCodeMetadata.</param>
         /// <param name="UploadNewImageToSignOrInitial">UploadNewImageToSignOrInitial.</param>
         /// <param name="UploadNewImageToSignOrInitialMetadata">UploadNewImageToSignOrInitialMetadata.</param>
-        public AccountUISettings(AdminMessage AdminMessage = default(AdminMessage), string AllowUsersToEditSharedAccess = default(string), SettingsMetadata AllowUsersToEditSharedAccessMetadata = default(SettingsMetadata), AskAnAdmin AskAnAdmin = default(AskAnAdmin), string ClickwrapSchemaVersion = default(string), SettingsMetadata ClickwrapSchemaVersionMetadata = default(SettingsMetadata), string DisableWebAppAccess = default(string), SettingsMetadata DisableWebAppAccessMetadata = default(SettingsMetadata), string EnableAdminMessage = default(string), SettingsMetadata EnableAdminMessageMetadata = default(SettingsMetadata), string EnableEasySignCanUseMultiTemplateApply = default(string), SettingsMetadata EnableEasySignCanUseMultiTemplateApplyMetadata = default(SettingsMetadata), string EnableEasySignTemplateUpload = default(string), SettingsMetadata EnableEasySignTemplateUploadMetadata = default(SettingsMetadata), string EnableEnvelopeCopyWithData = default(string), SettingsMetadata EnableEnvelopeCopyWithDataMetadata = default(SettingsMetadata), string EnableEnvelopeTypes = default(string), SettingsMetadata EnableEnvelopeTypesMetadata = default(SettingsMetadata), string EnableLegacySendflowLink = default(string), SettingsMetadata EnableLegacySendflowLinkMetadata = default(SettingsMetadata), string HasExternalLinkedAccounts = default(string), SettingsMetadata HasExternalLinkedAccountsMetadata = default(SettingsMetadata), string HideSendAnEnvelope = default(string), SettingsMetadata HideSendAnEnvelopeMetadata = default(SettingsMetadata), string HideUseATemplate = default(string), string HideUseATemplateInPrepare = default(string), SettingsMetadata HideUseATemplateInPrepareMetadata = default(SettingsMetadata), SettingsMetadata HideUseATemplateMetadata = default(SettingsMetadata), string OrderBasedRecipientIdGeneration = default(string), SettingsMetadata OrderBasedRecipientIdGenerationMetadata = default(SettingsMetadata), string RemoveEnvelopeForwarding = default(string), SettingsMetadata RemoveEnvelopeForwardingMetadata = default(SettingsMetadata), string ShouldRedactAccessCode = default(string), SettingsMetadata ShouldRedactAccessCodeMetadata = default(SettingsMetadata), string UploadNewImageToSignOrInitial = default(string), SettingsMetadata UploadNewImageToSignOrInitialMetadata = default(SettingsMetadata))
+        public AccountUISettings(AdminMessage AdminMessage = default(AdminMessage), string AllowUsersToEditSharedAccess = default(string), SettingsMetadata AllowUsersToEditSharedAccessMetadata = default(SettingsMetadata), AskAnAdmin AskAnAdmin = default(AskAnAdmin), string ClickwrapSchemaVersion = default(string), SettingsMetadata ClickwrapSchemaVersionMetadata = default(SettingsMetadata), string DisableWebAppAccess = default(string), SettingsMetadata DisableWebAppAccessMetadata = default(SettingsMetadata), string EnableAdminMessage = default(string), SettingsMetadata EnableAdminMessageMetadata = default(SettingsMetadata), string EnableEasySignCanUseMultiTemplateApply = default(string), SettingsMetadata EnableEasySignCanUseMultiTemplateApplyMetadata = default(SettingsMetadata), string EnableEasySignTemplateUpload = default(string), SettingsMetadata EnableEasySignTemplateUploadMetadata = default(SettingsMetadata), string EnableEnvelopeCopyWithData = default(string), SettingsMetadata EnableEnvelopeCopyWithDataMetadata = default(SettingsMetadata), string EnableEnvelopeTypes = default(string), SettingsMetadata EnableEnvelopeTypesMetadata = default(SettingsMetadata), string EnableLegacySendflowLink = default(string), SettingsMetadata EnableLegacySendflowLinkMetadata = default(SettingsMetadata), string HasExternalLinkedAccounts = default(string), SettingsMetadata HasExternalLinkedAccountsMetadata = default(SettingsMetadata), string HideSendAnEnvelope = default(string), SettingsMetadata HideSendAnEnvelopeMetadata = default(SettingsMetadata), string HideUseATemplate = default(string), string HideUseATemplateInPrepare = default(string), SettingsMetadata HideUseATemplateInPrepareMetadata = default(SettingsMetadata), SettingsMetadata HideUseATemplateMetadata = default(SettingsMetadata), string IsNetworkConfigCustodian = default(string), SettingsMetadata IsNetworkConfigCustodianMetadata = default(SettingsMetadata), string OrderBasedRecipientIdGeneration = default(string), SettingsMetadata OrderBasedRecipientIdGenerationMetadata = default(SettingsMetadata), string RemoveEnvelopeForwarding = default(string), SettingsMetadata RemoveEnvelopeForwardingMetadata = default(SettingsMetadata), string ShouldRedactAccessCode = default(string), SettingsMetadata ShouldRedactAccessCodeMetadata = default(SettingsMetadata), string UploadNewImageToSignOrInitial = default(string), SettingsMetadata UploadNewImageToSignOrInitialMetadata = default(SettingsMetadata))
         {
             this.AdminMessage = AdminMessage;
             this.AllowUsersToEditSharedAccess = AllowUsersToEditSharedAccess;
@@ -101,6 +103,8 @@ namespace DocuSign.eSign.Model
             this.HideUseATemplateInPrepare = HideUseATemplateInPrepare;
             this.HideUseATemplateInPrepareMetadata = HideUseATemplateInPrepareMetadata;
             this.HideUseATemplateMetadata = HideUseATemplateMetadata;
+            this.IsNetworkConfigCustodian = IsNetworkConfigCustodian;
+            this.IsNetworkConfigCustodianMetadata = IsNetworkConfigCustodianMetadata;
             this.OrderBasedRecipientIdGeneration = OrderBasedRecipientIdGeneration;
             this.OrderBasedRecipientIdGenerationMetadata = OrderBasedRecipientIdGenerationMetadata;
             this.RemoveEnvelopeForwarding = RemoveEnvelopeForwarding;
@@ -252,6 +256,16 @@ namespace DocuSign.eSign.Model
         [DataMember(Name="hideUseATemplateMetadata", EmitDefaultValue=false)]
         public SettingsMetadata HideUseATemplateMetadata { get; set; }
         /// <summary>
+        /// Gets or Sets IsNetworkConfigCustodian
+        /// </summary>
+        [DataMember(Name="isNetworkConfigCustodian", EmitDefaultValue=false)]
+        public string IsNetworkConfigCustodian { get; set; }
+        /// <summary>
+        /// Gets or Sets IsNetworkConfigCustodianMetadata
+        /// </summary>
+        [DataMember(Name="isNetworkConfigCustodianMetadata", EmitDefaultValue=false)]
+        public SettingsMetadata IsNetworkConfigCustodianMetadata { get; set; }
+        /// <summary>
         /// Gets or Sets OrderBasedRecipientIdGeneration
         /// </summary>
         [DataMember(Name="orderBasedRecipientIdGeneration", EmitDefaultValue=false)]
@@ -327,6 +341,8 @@ namespace DocuSign.eSign.Model
             sb.Append("  HideUseATemplateInPrepare: ").Append(HideUseATemplateInPrepare).Append("\n");
             sb.Append("  HideUseATemplateInPrepareMetadata: ").Append(HideUseATemplateInPrepareMetadata).Append("\n");
             sb.Append("  HideUseATemplateMetadata: ").Append(HideUseATemplateMetadata).Append("\n");
+            sb.Append("  IsNetworkConfigCustodian: ").Append(IsNetworkConfigCustodian).Append("\n");
+            sb.Append("  IsNetworkConfigCustodianMetadata: ").Append(IsNetworkConfigCustodianMetadata).Append("\n");
             sb.Append("  OrderBasedRecipientIdGeneration: ").Append(OrderBasedRecipientIdGeneration).Append("\n");
             sb.Append("  OrderBasedRecipientIdGenerationMetadata: ").Append(OrderBasedRecipientIdGenerationMetadata).Append("\n");
             sb.Append("  RemoveEnvelopeForwarding: ").Append(RemoveEnvelopeForwarding).Append("\n");
@@ -512,6 +528,16 @@ namespace DocuSign.eSign.Model
                     this.HideUseATemplateMetadata.Equals(other.HideUseATemplateMetadata)
                 ) && 
                 (
+                    this.IsNetworkConfigCustodian == other.IsNetworkConfigCustodian ||
+                    this.IsNetworkConfigCustodian != null &&
+                    this.IsNetworkConfigCustodian.Equals(other.IsNetworkConfigCustodian)
+                ) && 
+                (
+                    this.IsNetworkConfigCustodianMetadata == other.IsNetworkConfigCustodianMetadata ||
+                    this.IsNetworkConfigCustodianMetadata != null &&
+                    this.IsNetworkConfigCustodianMetadata.Equals(other.IsNetworkConfigCustodianMetadata)
+                ) && 
+                (
                     this.OrderBasedRecipientIdGeneration == other.OrderBasedRecipientIdGeneration ||
                     this.OrderBasedRecipientIdGeneration != null &&
                     this.OrderBasedRecipientIdGeneration.Equals(other.OrderBasedRecipientIdGeneration)
@@ -620,6 +646,10 @@ namespace DocuSign.eSign.Model
                     hash = hash * 59 + this.HideUseATemplateInPrepareMetadata.GetHashCode();
                 if (this.HideUseATemplateMetadata != null)
                     hash = hash * 59 + this.HideUseATemplateMetadata.GetHashCode();
+                if (this.IsNetworkConfigCustodian != null)
+                    hash = hash * 59 + this.IsNetworkConfigCustodian.GetHashCode();
+                if (this.IsNetworkConfigCustodianMetadata != null)
+                    hash = hash * 59 + this.IsNetworkConfigCustodianMetadata.GetHashCode();
                 if (this.OrderBasedRecipientIdGeneration != null)
                     hash = hash * 59 + this.OrderBasedRecipientIdGeneration.GetHashCode();
                 if (this.OrderBasedRecipientIdGenerationMetadata != null)
